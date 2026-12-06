@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrey Mishra | AI/ML &amp; Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Shrey Mishra — B.Tech (Hon's) CSE (Data Science) student at CSVTU Bhilai building Machine Learning, NLP, Generative AI, and ETL Data Pipeline systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>shrey.mishra</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-btn" id="themeToggle" aria-label="Switch color theme" title="Toggle Light/Dark theme">
+            <span id="themeIcon">☀️</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="pulse"></span>
+          Seeking 6-Month Internship · Jan – Jun 2027
+        </div>
+        <h1>Hi, I'm <span class="gradient-text">Shrey Mishra</span>.</h1>
+        <p class="hero-role">B.Tech (Hon's) CSE (Data Science) · AI/ML, NLP &amp; Data Pipelines</p>
+        <p class="hero-summary">
+          Computer Science &amp; Engineering (Data Science) undergraduate at
+          <strong>CSVTU-UTD, Bhilai</strong> building practical machine learning models,
+          NLP analytics systems, Generative AI tools, and automated ETL pipelines with
+          Python, SQL, Pandas, and Scikit-learn.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="https://www.linkedin.com/in/shrey-mishra-b9792b32b" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            LinkedIn Profile
+          </a>
+          <a href="https://github.com/shrey846" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            GitHub (@shrey846)
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric">
+            <span class="metric-val">87%+</span>
+            <span class="metric-lbl">Health Risk ML Accuracy</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">70%+</span>
+            <span class="metric-lbl">ETL Time Reduction</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val" id="repoCountMetric">12+</span>
+            <span class="metric-lbl">Public GitHub Repos</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">2028</span>
+            <span class="metric-lbl">B.Tech (Hon's) Class</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Profile Snapshot">
+        <div class="avatar-wrap">
+          <img
+            src="https://avatars.githubusercontent.com/u/183808550?v=4"
+            alt="Shrey Mishra"
+            class="avatar"
+            onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+          />
+          <div id="avatarFallback" class="avatar-fallback" style="display:none;">SM</div>
+        </div>
+        <div class="card-meta">
+          <h2>Shrey Mishra</h2>
+          <p class="mono muted">@shrey846 · Bhilai, Chhattisgarh</p>
+        </div>
+        <ul class="quick-facts">
+          <li><span>Focus</span><strong>AI/ML · NLP · ETL · GenAI</strong></li>
+          <li><span>Campus</span><strong>CSVTU-UTD, Bhilai</strong></li>
+          <li><span>Role</span><strong>Google Gemini Student Ambassador</strong></li>
+          <li><span>Email</span><a href="mailto:mishrashrey8@gmail.com">mishrashrey8@gmail.com</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured Work</p>
+          <h2>Projects &amp; Engineering Builds</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ml-nlp">ML &amp; NLP</button>
+          <button class="filter-btn" data-filter="data-eng">Data Pipelines</button>
+          <button class="filter-btn" data-filter="genai">GenAI &amp; Apps</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card" data-category="ml-nlp">
+          <div class="project-top">
+            <span class="tag">NLP &amp; Clustering</span>
+            <span class="tag tag-accent">Dashboard</span>
+          </div>
+          <h3>AI-Powered Community Insights System</h3>
+          <p>
+            NLP-based feedback analytics pipeline analyzing survey text using TF-IDF, K-Means
+            clustering with silhouette selection, lexicon sentiment scoring, and Logistic
+            Regression priority triage with interactive HTML dashboards.
+          </p>
+          <div class="tech-pills">
+            <span>Python</span><span>TF-IDF</span><span>K-Means</span><span>Scikit-learn</span><span>Matplotlib</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shrey846/ai-community-insights-system" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ml-nlp">
+          <div class="project-top">
+            <span class="tag">Healthcare ML</span>
+            <span class="tag tag-accent">87%+ Accuracy</span>
+          </div>
+          <h3>Smart Health Risk Prediction Model</h3>
+          <p>
+            Supervised classification pipeline comparing Random Forest and standardized Logistic
+            Regression to predict elevated health risk across clinical markers, complete with
+            ROC-AUC evaluation, patient risk drivers, and interpretable distribution charts.
+          </p>
+          <div class="tech-pills">
+            <span>Python</span><span>Random Forest</span><span>Logistic Regression</span><span>Pandas</span><span>Scikit-learn</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shrey846/smart-health-risk-prediction" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ml-nlp">
+          <div class="project-top">
+            <span class="tag">NLP Matching</span>
+            <span class="tag tag-accent">LSA + TF-IDF</span>
+          </div>
+          <h3>AI Resume Analyzer</h3>
+          <p>
+            Resume-to-job alignment analyzer computing composite match scores via TF-IDF cosine
+            similarity, Latent Semantic Analysis (TruncatedSVD), and synonym-aware skill
+            ontology matching to generate actionable improvement feedback.
+          </p>
+          <div class="tech-pills">
+            <span>Python</span><span>NLP</span><span>TF-IDF</span><span>TruncatedSVD</span><span>HTML Reports</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shrey846/ai-resume-analyzer" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="data-eng">
+          <div class="project-top">
+            <span class="tag">Data Engineering</span>
+            <span class="tag tag-accent">70%+ Time Saved</span>
+          </div>
+          <h3>Real-Time Data Pipeline for Analytics</h3>
+          <p>
+            Micro-batch ETL pipeline for streaming JSONL ingestion, automated deduplication,
+            mixed-timestamp normalization, category-median imputation, quarantine handling, and
+            idempotent SQLite analytical warehouse loading with speedup benchmarks.
+          </p>
+          <div class="tech-pills">
+            <span>Python</span><span>SQL / SQLite</span><span>Pandas</span><span>ETL</span><span>Benchmarking</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shrey846/realtime-analytics-etl-pipeline" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="genai">
+          <div class="project-top">
+            <span class="tag">Generative AI</span>
+            <span class="tag tag-accent">Open Source</span>
+          </div>
+          <h3>PromptForge AI</h3>
+          <p>
+            AI-powered prompt optimizer evaluating prompts across 15+ quality metrics with
+            multi-model rewrite workflows for stronger instruction clarity and reliability.
+          </p>
+          <div class="tech-pills">
+            <span>Generative AI</span><span>LLMs</span><span>Prompt Engineering</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shrey846/promptforge-ai" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ml-nlp">
+          <div class="project-top">
+            <span class="tag">Predictive Analytics</span>
+            <span class="tag tag-accent">Forecasting</span>
+          </div>
+          <h3>AI-Driven Demand Forecasting</h3>
+          <p>
+            Machine learning demand forecasting and intelligent inventory optimization system
+            built to model seasonal patterns and reduce stockout/overstock inefficiencies.
+          </p>
+          <div class="tech-pills">
+            <span>Python</span><span>Machine Learning</span><span>Forecasting</span><span>Pandas</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/shrey846/ai-demand-forecasting" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Experience &amp; Leadership</p>
+          <h2>Internships, Training &amp; Outreach</h2>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>IBM SkillsBuild Data Analytics With AI Internship</h3>
+              <span class="tag">Data Analytics &amp; AI</span>
+            </div>
+            <p class="muted">Applied Machine Learning, Data Wrangling &amp; Predictive Modeling</p>
+            <ul>
+              <li>Executed end-to-end data cleaning, wrangling, and preprocessing across structured datasets.</li>
+              <li>Built predictive analysis models and visual analytics reports for insight communication.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>Vocational Training — CSVTU-FORTE x AIMantraas</h3>
+              <span class="tag">AI &amp; IoT</span>
+            </div>
+            <p class="muted">Artificial Intelligence and Internet of Things</p>
+            <ul>
+              <li>Worked with LLMs, TensorFlow, Generative AI, Prompt Engineering, and N8N AI automation workflows.</li>
+              <li>Explored hardware integration across drones, IoT sensors, and robotics systems.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <h3>Student Ambassador — Google Gemini</h3>
+              <span class="tag">Leadership &amp; Outreach</span>
+            </div>
+            <p class="muted">Student Outreach and AI Awareness</p>
+            <ul>
+              <li>Conducted AI awareness sessions encouraging peer learning and practical adoption of AI tools.</li>
+              <li>Promoted responsible, ethical exploration of Generative AI technologies across the campus community.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Capabilities</p>
+          <h2>Technical Stack &amp; Core Competencies</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Programming &amp; Querying</h3>
+          <div class="tech-pills">
+            <span>Python</span><span>SQL</span><span>R</span><span>C</span><span>C++</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Data Science &amp; AI/ML</h3>
+          <div class="tech-pills">
+            <span>Machine Learning</span><span>NLP</span><span>Data Analytics</span><span>Data Visualization</span><span>Generative AI</span><span>LLMs</span><span>Prompt Engineering</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Libraries &amp; Databases</h3>
+          <div class="tech-pills">
+            <span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Matplotlib</span><span>TensorFlow</span><span>MongoDB</span><span>SQLite</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Cloud, Web &amp; Tools</h3>
+          <div class="tech-pills">
+            <span>AWS Cloud</span><span>Google Cloud</span><span>Git &amp; GitHub</span><span>React.js</span><span>Vercel</span><span>Firebase</span><span>N8N</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Credentials</p>
+          <h2>Education &amp; Certifications</h2>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="info-card">
+          <span class="tag tag-accent">2024 – 2028</span>
+          <h3>B.Tech (Hon's) Computer Science &amp; Engineering (Data Science)</h3>
+          <p class="muted">Chhattisgarh Swami Vivekanand Technical University (CSVTU), UTD, Bhilai</p>
+          <p class="small-note">
+            Core Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming,
+            Operating Systems, Computer Networks, Machine Learning, and Data Science.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <span class="tag">Achievements &amp; Certifications</span>
+          <h3>Verified Industry &amp; Cloud Credentials</h3>
+          <ul class="cert-list">
+            <li><strong>Cloud Certifications:</strong> AWS, Google Cloud, and Oracle Cloud</li>
+            <li><strong>IIT Madras Pravartak:</strong> Certified Intelligent Data Center-o-m</li>
+            <li><strong>Additional Training:</strong> Coursera &amp; Indian Institute of Creative Certifications</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Let's Build Practical AI &amp; Data Systems</h2>
+          <p class="muted">
+            Actively seeking a <strong>6-month Data Science / AI-ML / Data Engineering internship</strong>
+            starting January – June 2027. Reach out anytime via email or LinkedIn.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyEmailBtn" data-email="mishrashrey8@gmail.com">
+            Copy Email (mishrashrey8@gmail.com)
+          </button>
+          <a href="https://www.linkedin.com/in/shrey-mishra-b9792b32b" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Message on LinkedIn
+          </a>
+          <a href="tel:+918305909022" class="btn btn-ghost">+91-8305909022</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/shrey846" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://www.linkedin.com/in/shrey-mishra-b9792b32b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span>·</span>
+          <a href="https://x.com/mishrashrey8" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+          <span>·</span>
+          <a href="https://instagram.com/shrey_mishra84" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year"></span> Shrey Mishra · Built and hosted on GitHub Pages.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
